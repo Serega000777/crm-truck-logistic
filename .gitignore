@@ -1,0 +1,10 @@
+node_modules
+.env
+dist
+coverage
+*.log
+frontend/dist
+backend/dist
+bot/dist
+shared/dist
+.vite
